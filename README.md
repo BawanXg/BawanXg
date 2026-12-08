@@ -35,6 +35,8 @@ An online e-visa platform. I built the site in React with an admin dashboard, a 
 The code for client projects is private, but I'm happy to walk through how I built them on a call.
 
 ## Open source
+- [click-to-edit-cms](https://github.com/BawanXg/click-to-edit-cms) ([live demo](https://bawanxg.github.io/click-to-edit-cms/admin/)): click any text on a website and edit it. A smaller version of the dashboard I made for Shalyar (Next.js, TypeScript).
+- [ai-support-bot](https://github.com/BawanXg/ai-support-bot): a support bot that answers customers from a company's own docs on WhatsApp, Messenger and websites, and passes them to a human when it doesn't know (Python, FastAPI, Claude).
 - [ukh-discord-bot](https://github.com/BawanXg/ukh-discord-bot): the bot that runs our UKH Software Engineering Discord server. Deadline reminders, self-roles and anti-raid protection.
 
 ## Contact
