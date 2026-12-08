@@ -11,6 +11,10 @@ A general trading and restaurant services company. I built their website in Next
 
 <img src="screenshots/shalyar-desktop.jpg" width="72%"> <img src="screenshots/shalyar-mobile.jpg" width="20%">
 
+The mobile app (English, Kurdish, Arabic and Chinese, with a 3D product viewer):
+
+<img src="screenshots/shalyar-app-1-home.jpg" width="23%"> <img src="screenshots/shalyar-app-2-quote.jpg" width="23%"> <img src="screenshots/shalyar-app-5-partners.jpg" width="23%"> <img src="screenshots/shalyar-app-7-viewer.jpg" width="23%">
+
 ### Rosmalen Sky ([rosmalensky.com](https://rosmalensky.com))
 A travel agency in Erbil. I made their website in English, Kurdish and Arabic, a CRM / ERP desktop app in C# that the whole office uses through one server, and an AI assistant that answers customers about visas on WhatsApp, Messenger and their websites, using the agency's own guides.
 
