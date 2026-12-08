@@ -45,3 +45,8 @@ E-visa platform in React 19 + Vite + Tailwind with an **admin dashboard**, an in
 
 > Client source code is private. Happy to walk through the code and architecture on a call.
 
+
+---
+
+## 📫 Contact
+📧 [bawangallali@outlook.com](mailto:bawangallali@outlook.com) · 📍 Erbil, Iraq (GMT+3) · Open to freelance & remote work
