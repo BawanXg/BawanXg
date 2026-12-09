@@ -40,4 +40,4 @@ The code for client projects is private, but I'm happy to walk through how I bui
 - [ukh-discord-bot](https://github.com/BawanXg/ukh-discord-bot): the bot that runs our UKH Software Engineering Discord server. Deadline reminders, self-roles and anti-raid protection.
 
 ## Contact
-Email: [bawangallali@outlook.com](mailto:bawangallali@outlook.com)
+Email: [bawangallali@outlook.com](mailto:bawangallali@outlook.com) · LinkedIn: [bawangoran](https://www.linkedin.com/in/bawangoran)
